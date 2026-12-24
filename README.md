@@ -1,69 +1,80 @@
-# Topological Relational Ancestral Causal Entanglement (TRACE) — Monte Carlo & Bell-Bound Verification Suite
+# Topological Relational Ancestral Causal Entanglement: Verification Suite
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24710204.svg)](https://doi.org/10.5281/zenodo.24710204)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Zenodo Concept DOI](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.24710203-blue)](https://doi.org/10.5281/zenodo.24710203)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1557--244X-brightgreen)](https://orcid.org/0009-0003-1557-244X)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-yellow)](https://www.python.org/)
 
-Official computational verification suite, importance-sampled Monte Carlo DAG phase-space simulator, and quantum correlation diagnostic codebase for the preprint:
+Standalone numerical, algebraic, and Monte Carlo verification suite and publication figure pipeline accompanying:
 
-> **Topological Relational Ancestral Causal Entanglement (TRACE): Combinatorial Singlet Correlations, Tsirelson Bound Saturation, and Exact No-Signaling on Discrete Causal Networks**  
-> Author: Dev S. Patel (December 2026)  
-> DOI: [10.5281/zenodo.24710204](https://doi.org/10.5281/zenodo.24710204)
+> Dev S. Patel, *Topological Relational Ancestral Causal Entanglement: Combinatorial Singlet Correlations, Tsirelson Bound Saturation, and Exact No-Signaling on Discrete Causal Networks*, Zenodo Preprint (2026), DOI: [10.5281/zenodo.24710203](https://doi.org/10.5281/zenodo.24710203).
 
 ---
 
-## 🔭 Overview & Key Physical Results
+## 1. Theoretical & Foundational Overview
 
-This repository contains the numerical verification code and multi-panel diagnostic figures for **Topological Relational Ancestral Causal Entanglement (TRACE)**—a boundary-constrained relational quantum-foundational model deriving continuous SU(2) singlet correlations, exact algebraic saturation of the Tsirelson bound (|S_CHSH| = 2√2), and strict relativistic No-Signaling (v_signal ≤ c) on discrete causal networks without postulating primitive Hilbert spaces, non-local wavefunction collapse, or the Born probability rule:
+This repository verifies the complete bipartite, photonic, non-maximally entangled, and multi-party correlation calculus on discrete causal networks:
 
-* **Topological Non-Traversability:** Models spatially separated singlet pairs as conserved 1D Weitzenböck axial-torsion filaments linking anti-phase chiral-frame soliton cores (U₁ U₂† = −I) across a coarse-grained spacetime manifold, maintaining O(1) relational adjacency across arbitrary metric separations while remaining strictly non-traversable for classical superluminal signaling.
-* **Combinatorial Derivation of Born-Rule Correlations & Tsirelson Saturation:** Derives continuous SU(2) rotational transformations via Cayley–Klein matrix multiplication across discrete lattice edges and real invariant projection −i Tr[(â·σ)U]. Partitioning the orientation domain into exact Lebesgue phase-space intervals Ω₊(a,b) ⊔ Ω₋(a,b) weighted by discrete bit-momentum flux conservation yields exact sin²(θ/2) and cos²(θ/2) coincidence probabilities, reproducing the singlet correlation E(a,b) = −cos(a − b) and saturating |S_CHSH| = 2√2.
-* **Two-Boundary Consistency & Bell's Theorem:** Reconciles Bell's theorem with underlying network determinism via Hall's relaxed Bell inequality and Barrett–Gisin information bounds, demonstrating that the minimal setting-parameter mutual Shannon information (I_min(λ; a,b) ≈ 0.04627 bits) arises from global two-boundary topological constraints on admissible histories and many-to-one macroscopic coarse-graining rather than unconstrained local forward evolution.
-* **Exact Relativistic No-Signaling, Multipartite Scaling & Sub-Equilibration Bound:** Proves parity symmetry of the conditional SU(2) torsion kernel ρ(U; a,b) = ρ(−U; a,b), guaranteeing exact marginal independence P(B = ±1 | a,b) = 1/2, extends the Cayley–Klein transfer calculus to N-party GHZ–MABK states with exponential scaling |⟨M_N⟩| = 2^((N+1)/2), and predicts a falsifiable drop in Bell visibility (|S_CHSH| < 2√2) if analyzer orientations are modulated faster than the soliton core equilibration timescale τ_core = R_sol / c.
-
----
-
-## ⚙️ Simulation Architecture & Numerical Diagnostics
-
-* **Function:** Executes importance-sampled Monte Carlo simulations (N = 10⁵ trajectories per analyzer setting) over the SU(2) orientation domain subject to the anti-phase two-boundary filament constraint (U₁ U₂† = −I) and flux-weighted threshold readouts, alongside analytical information-theoretic and multipartite MABK verification.
-* **Verification:** Reproduces the exact singlet correlation curve E(θ) = −cos θ across θ ∈ [0, π], verifies exact No-Signaling marginal invariance P(B = +1 | a,b) = 0.500 ± 0.002 across full analyzer sweeps a ∈ [0, 2π] at fixed b = π/3, confirms I_min(λ; a,b) ≈ 0.04627 bits at the Tsirelson bound |S_CHSH| = 2√2 ≈ 2.8284, and validates N-party GHZ–MABK exponential scaling |⟨M_N⟩| = 2^((N+1)/2) for N = 2,...,6.
-* **Outputs:**
-  * `TRACE_Quantum_Diagnostics.png` (High-resolution 300 DPI 4-panel diagnostic figure: (a) combinatorial singlet correlation vs. classical LHV bound, (b) minimal setting-parameter mutual information up to the Tsirelson bound, (c) exact No-Signaling marginal invariance, and (d) N-party GHZ–MABK exponential scaling).
+* **Discrete Cayley–Klein Transfer & $p = 2$ Uniqueness:** Verifies composite orthogonal transfer routing for both massive spin-$1/2$ frames ($T_{\theta} = (T_{\Delta\theta})^{N_{\mathrm{cells}}} \in SO(2)$) and massless spin-$1$ photonic null-cone helicity ($E_{\mathrm{phot}}(a,b) = -\cos(2(a-b))$), alongside rotational path-conservation uniqueness selecting the quadratic bit-momentum flux exponent $p = 2$.
+* **Continuous Zero-Parameter $SU(2)$ Boundary-Flux Kernel:** Performs $2 \times 10^{6}$-sample Haar-measure Monte Carlo integration of $\rho_{\mathrm{flux}}(U;\hat{a},\hat{b}) = \frac{3\pi}{16}(\vert{}\mathcal{I}_{a}(U)\vert{} + \vert{}\mathcal{I}_{b}(U)\vert{})$, confirming setting-independent normalization ($\langle \rho_{\mathrm{flux}} \rangle = 1$), exact singlet correlation $E(\hat{a},\hat{b}) = -\hat{a}\cdot\hat{b}$, and automatic antipodal No-Signaling ($\langle B \rangle \equiv 0$).
+* **Bell Information Floor & Core Equilibration Threshold:** Evaluates the Barrett–Gisin / Hall minimal mutual Shannon information ($I_{\min} \approx 0.04627\,\mathrm{bits}$) and the sub-equilibration LHV-crossing threshold $\tau_{\mathrm{crit}} = \tau_{\mathrm{core}}\ln(2+\sqrt{2}) \approx 1.2279\,\tau_{\mathrm{core}}$ anchored at $\tau_{\mathrm{core}} \in [1.97 \times 10^{-28}, 1.00 \times 10^{-27}]\,\mathrm{s}$.
+* **Non-Maximally Entangled & Multi-Party Extensions:** Verifies asymmetric flux routing with non-zero setting-independent marginals ($\langle B \rangle = -\cos(2\gamma)\cos b$), Tilted CHSH saturation ($I_{\alpha}^{\max} = \sqrt{8+2\alpha^{2}}$), Hardy's paradox ($P_{\mathrm{Hardy}}^{\max} = (5\sqrt{5}-11)/2$), recursive $N$-party GHZ–MABK scaling ($\vert{}\langle\mathcal{M}_{N}\rangle\vert{} = 2^{(N+1)/2}$), and $W_{N}$ two-rail concurrence ($\mathcal{C}_{ij} = 2/N$).
 
 ---
 
-## 📦 Requirements
+## 2. Repository Directory Structure
 
-* Python ≥ 3.8
-* `numpy >= 1.24.0`
-* `matplotlib >= 3.7.0`
+```text
+TRACE-Solvers-and-Figures/
+├── README.md
+└── verification and figure-generation script/
+    ├── run_trace_verification.py
+    └── TRACE_Quantum_Diagnostics.png
+```
 
-Install all dependencies via `pip`:
+---
+
+## 3. Quantitative Verification Benchmarks
+
+All assertions pass to machine precision (algebraic) or $2 \times 10^{6}$-sample Monte Carlo convergence:
+
+| Benchmark | Observable | Computed Value | Exact Theoretical Target |
+| :--- | :--- | :--- | :--- |
+| Spin-$1/2$ CHSH Saturation | $\|S_{\mathrm{CHSH}}\|$ | `2.82842712` | $2\sqrt{2} \approx 2.82842712$ |
+| Spin-$1$ Photonic CHSH (halved angles) | $\|S_{\mathrm{CHSH}}\|$ | `2.82842712` | $2\sqrt{2} \approx 2.82842712$ |
+| Minimal Mutual Information | $I_{\min}(2\sqrt{2})$ | `0.046274 bits` | $0.046274\,\mathrm{bits}$ |
+| $SU(2)$ Haar Kernel Norm ($2 \times 10^{6}$) | $\langle \rho_{\mathrm{flux}} \rangle$ | `0.99986` | $1.00000$ |
+| $SU(2)$ Singlet Integral ($\theta = \pi/3$) | $E(\hat{a},\hat{b})$ | `-0.49873` | $-0.50000$ |
+| Antipodal No-Signaling Marginal | $\langle B \rangle$ | `-0.00001` | $0.00000$ |
+| Tilted CHSH ($\alpha = 0.5, 1.0, 1.5$) | $I_{\alpha}^{\max}$ | `2.915476`, `3.162278`, `3.535534` | $\sqrt{8 + 2\alpha^{2}}$ |
+| Hardy's Paradox Maximum | $P_{\mathrm{Hardy}}^{\max}$ | `0.090170` | $(5\sqrt{5}-11)/2 \approx 0.090170$ |
+| $N$-Party GHZ–MABK ($N = 2\text{--}6$) | $\|\langle \mathcal{M}_{N} \rangle\|$ | `2.828427` to `11.313708` | $2^{(N+1)/2}$ |
+| $N$-Party $W_{N}$ Concurrence ($N = 2\text{--}6$) | $\mathcal{C}_{ij}(W_{N})$ | `1.000000` to `0.333333` | $2/N$ |
+
+---
+
+## 4. Quick Reproduction Commands
+
+Requires Python 3 with `numpy` and `matplotlib`:
 
 ```bash
-pip install numpy matplotlib
+python3 "verification and figure-generation script/run_trace_verification.py"
 ```
+
+This executes all algebraic and Monte Carlo assertions and regenerates `TRACE_Quantum_Diagnostics.png`.
 
 ---
 
-## 📜 Citation
-
-If you use or verify this computational simulation suite in your research, please cite the TRACE manuscript:
+## 5. Citation
 
 ```bibtex
-@article{patel2026trace,
-  title   = {Topological Relational Ancestral Causal Entanglement (TRACE): Combinatorial Singlet Correlations, Tsirelson Bound Saturation, and Exact No-Signaling on Discrete Causal Networks},
-  author  = {Patel, Dev S.},
-  year    = {2026},
-  month   = {dec},
-  doi     = {10.5281/zenodo.24710204},
-  url     = {[https://doi.org/10.5281/zenodo.24710204](https://doi.org/10.5281/zenodo.24710204)}
+@misc{patel2026trace,
+  author    = {Patel, Dev S.},
+  title     = {{Topological Relational Ancestral Causal Entanglement: Combinatorial Singlet Correlations, Tsirelson Bound Saturation, and Exact No-Signaling on Discrete Causal Networks}},
+  year      = {2026},
+  month     = {dec},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24710203},
+  url       = {[https://doi.org/10.5281/zenodo.24710203](https://doi.org/10.5281/zenodo.24710203)}
 }
 ```
-
----
-
-## 📄 License
-
-This project is open-source and distributed under the [MIT License](LICENSE).
 
