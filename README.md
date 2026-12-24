@@ -14,10 +14,10 @@ Standalone numerical, algebraic, and Monte Carlo verification suite and publicat
 
 This repository verifies the complete bipartite, photonic, non-maximally entangled, and multi-party correlation calculus on discrete causal networks:
 
-* **Discrete Cayley–Klein Transfer & $p = 2$ Uniqueness:** Verifies composite orthogonal transfer routing for both massive spin-$1/2$ frames ($T_{\theta} = (T_{\Delta\theta})^{N_{\mathrm{cells}}} \in SO(2)$) and massless spin-$1$ photonic null-cone helicity ($E_{\mathrm{phot}}(a,b) = -\cos(2(a-b))$), alongside rotational path-conservation uniqueness selecting the quadratic bit-momentum flux exponent $p = 2$.
-* **Continuous Zero-Parameter $SU(2)$ Boundary-Flux Kernel:** Performs $2 \times 10^{6}$-sample Haar-measure Monte Carlo integration of $\rho_{\mathrm{flux}}(U;\hat{a},\hat{b}) = \frac{3\pi}{16}(\vert{}\mathcal{I}_{a}(U)\vert{} + \vert{}\mathcal{I}_{b}(U)\vert{})$, confirming setting-independent normalization ($\langle \rho_{\mathrm{flux}} \rangle = 1$), exact singlet correlation $E(\hat{a},\hat{b}) = -\hat{a}\cdot\hat{b}$, and automatic antipodal No-Signaling ($\langle B \rangle \equiv 0$).
-* **Bell Information Floor & Core Equilibration Threshold:** Evaluates the Barrett–Gisin / Hall minimal mutual Shannon information ($I_{\min} \approx 0.04627\,\mathrm{bits}$) and the sub-equilibration LHV-crossing threshold $\tau_{\mathrm{crit}} = \tau_{\mathrm{core}}\ln(2+\sqrt{2}) \approx 1.2279\,\tau_{\mathrm{core}}$ anchored at $\tau_{\mathrm{core}} \in [1.97 \times 10^{-28}, 1.00 \times 10^{-27}]\,\mathrm{s}$.
-* **Non-Maximally Entangled & Multi-Party Extensions:** Verifies asymmetric flux routing with non-zero setting-independent marginals ($\langle B \rangle = -\cos(2\gamma)\cos b$), Tilted CHSH saturation ($I_{\alpha}^{\max} = \sqrt{8+2\alpha^{2}}$), Hardy's paradox ($P_{\mathrm{Hardy}}^{\max} = (5\sqrt{5}-11)/2$), recursive $N$-party GHZ–MABK scaling ($\vert{}\langle\mathcal{M}_{N}\rangle\vert{} = 2^{(N+1)/2}$), and $W_{N}$ two-rail concurrence ($\mathcal{C}_{ij} = 2/N$).
+* **Discrete Cayley–Klein Transfer & p = 2 Uniqueness:** Verifies composite orthogonal transfer routing for both massive spin-1/2 frames (`T_θ = (T_Δθ)^(N_cells) ∈ SO(2)`) and massless spin-1 photonic null-cone helicity (`E_phot(a, b) = −cos(2(a − b))`), alongside rotational path-conservation uniqueness selecting the quadratic bit-momentum flux exponent `p = 2`.
+* **Continuous Zero-Parameter SU(2) Boundary-Flux Kernel:** Performs 2 × 10⁶-sample Haar-measure Monte Carlo integration of `ρ_flux(U; â, b̂) = (3π/16)(|I_a(U)| + |I_b(U)|)`, confirming setting-independent normalization (`⟨ρ_flux⟩ = 1`), exact singlet correlation (`E(â, b̂) = −â·b̂`), and automatic antipodal No-Signaling (`⟨B⟩ ≡ 0`).
+* **Bell Information Floor & Core Equilibration Threshold:** Evaluates the Barrett–Gisin / Hall minimal mutual Shannon information (`I_min ≈ 0.04627 bits`) and the sub-equilibration LHV-crossing threshold `τ_crit = τ_core ln(2 + √2) ≈ 1.2279 τ_core` anchored at `τ_core ∈ [1.97 × 10⁻²⁸, 1.00 × 10⁻²⁷] s`.
+* **Non-Maximally Entangled & Multi-Party Extensions:** Verifies asymmetric flux routing with non-zero setting-independent marginals (`⟨B⟩ = −cos(2γ) cos b`), Tilted CHSH saturation (`I_α^max = √(8 + 2α²)`), Hardy's paradox (`P_Hardy^max = (5√5 − 11)/2`), recursive *N*-party GHZ–MABK scaling (`|⟨M_N⟩| = 2^((N+1)/2)`), and W_N two-rail concurrence (`C_ij = 2/N`).
 
 ---
 
@@ -35,20 +35,20 @@ TRACE-Solvers-and-Figures/
 
 ## 3. Quantitative Verification Benchmarks
 
-All assertions pass to machine precision (algebraic) or $2 \times 10^{6}$-sample Monte Carlo convergence:
+All assertions pass to machine precision (algebraic) or 2 × 10⁶-sample Monte Carlo convergence:
 
 | Benchmark | Observable | Computed Value | Exact Theoretical Target |
 | :--- | :--- | :--- | :--- |
-| Spin-$1/2$ CHSH Saturation | $\|S_{\mathrm{CHSH}}\|$ | `2.82842712` | $2\sqrt{2} \approx 2.82842712$ |
-| Spin-$1$ Photonic CHSH (halved angles) | $\|S_{\mathrm{CHSH}}\|$ | `2.82842712` | $2\sqrt{2} \approx 2.82842712$ |
-| Minimal Mutual Information | $I_{\min}(2\sqrt{2})$ | `0.046274 bits` | $0.046274\,\mathrm{bits}$ |
-| $SU(2)$ Haar Kernel Norm ($2 \times 10^{6}$) | $\langle \rho_{\mathrm{flux}} \rangle$ | `0.99986` | $1.00000$ |
-| $SU(2)$ Singlet Integral ($\theta = \pi/3$) | $E(\hat{a},\hat{b})$ | `-0.49873` | $-0.50000$ |
-| Antipodal No-Signaling Marginal | $\langle B \rangle$ | `-0.00001` | $0.00000$ |
-| Tilted CHSH ($\alpha = 0.5, 1.0, 1.5$) | $I_{\alpha}^{\max}$ | `2.915476`, `3.162278`, `3.535534` | $\sqrt{8 + 2\alpha^{2}}$ |
-| Hardy's Paradox Maximum | $P_{\mathrm{Hardy}}^{\max}$ | `0.090170` | $(5\sqrt{5}-11)/2 \approx 0.090170$ |
-| $N$-Party GHZ–MABK ($N = 2\text{--}6$) | $\|\langle \mathcal{M}_{N} \rangle\|$ | `2.828427` to `11.313708` | $2^{(N+1)/2}$ |
-| $N$-Party $W_{N}$ Concurrence ($N = 2\text{--}6$) | $\mathcal{C}_{ij}(W_{N})$ | `1.000000` to `0.333333` | $2/N$ |
+| Spin-1/2 CHSH Saturation | `\|S_CHSH\|` | `2.82842712` | `2√2 ≈ 2.82842712` |
+| Spin-1 Photonic CHSH (halved angles) | `\|S_CHSH\|` | `2.82842712` | `2√2 ≈ 2.82842712` |
+| Minimal Mutual Information | `I_min(2√2)` | `0.046274 bits` | `0.046274 bits` |
+| SU(2) Haar Kernel Norm (2 × 10⁶) | `⟨ρ_flux⟩` | `0.99986` | `1.00000` |
+| SU(2) Singlet Integral (θ = π/3) | `E(â, b̂)` | `-0.49873` | `-0.50000` |
+| Antipodal No-Signaling Marginal | `⟨B⟩` | `-0.00001` | `0.00000` |
+| Tilted CHSH (α = 0.5, 1.0, 1.5) | `I_α^max` | `2.915476`, `3.162278`, `3.535534` | `√(8 + 2α²)` |
+| Hardy's Paradox Maximum | `P_Hardy^max` | `0.090170` | `(5√5 − 11)/2 ≈ 0.090170` |
+| N-Party GHZ–MABK (N = 2–6) | `\|⟨M_N⟩\|` | `2.828427` to `11.313708` | `2^((N+1)/2)` |
+| N-Party W_N Concurrence (N = 2–6) | `C_ij(W_N)` | `1.000000` to `0.333333` | `2/N` |
 
 ---
 
